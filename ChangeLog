@@ -1,3 +1,7 @@
+# 3.7
+
+- Update static file handling.
+
 # 3.6.3
 
 - tools/upgrade_mlmmjadmin.sh: mark CentOS/Rocky/Alma 10 as supported release.
