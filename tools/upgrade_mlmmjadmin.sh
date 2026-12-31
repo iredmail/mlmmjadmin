@@ -78,6 +78,9 @@ if [ X"${KERNEL_NAME}" == X'LINUX' ]; then
         elif [ X"${DISTRO_CODENAME}" == X'noble' ]; then
             # Ubuntu 24.04. Python 3.12
             export UWSGI_PY3_PLUGIN_NAME='python3'
+        elif [ X"${DISTRO_CODENAME}" == X'resolute' ]; then
+            # Ubuntu 26.04. Python 3.14
+            export UWSGI_PY3_PLUGIN_NAME='python3'
         else
             export UNSUPPORTED_RELEASE="YES"
         fi
